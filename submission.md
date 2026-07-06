@@ -93,6 +93,6 @@ I added a call to create_notification() after the rating was successfully saved 
 
 ## Git Commit History
 
-# Output from git log --oneline : 
+## Output from git log --oneline : 
 
 ![alt text](<Separate commits.png>) 
